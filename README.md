@@ -14,3 +14,9 @@ Run `make quality` and `make platform-verify` in the quality environment.
 The tests use fixture sensor-library calls and temporary files; the packaged
 ABI smoke checks metadata and pre-acquisition input rejection without
 accessing any real sensor or GPIO device.
+
+A version tag on a verified merged revision uses the shared native release
+workflow. It builds the same source archive and split Debian artifacts as the
+platform check without re-running the full test suite. Independent signed
+archive intake and any controller migration are separate changes; this
+workflow requests neither archive refresh nor image build.
