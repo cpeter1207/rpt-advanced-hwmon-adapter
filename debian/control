@@ -1,0 +1,23 @@
+Source: rpt-advanced-hwmon-adapter
+Section: hamradio
+Priority: optional
+Maintainer: RPT Advanced Maintainers <cpeter1207@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), cargo, rustc (>= 1.88), libclang-dev, libc6-dev, libsensors-dev
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+
+Package: librptadv-system-hwmon1
+Architecture: amd64 arm64
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends}
+Description: Linux hwmon adapter for RPT Advanced
+ Versioned C ABI for Linux sensor reads and PWM control on
+ controller non-audio threads.
+
+Package: librptadv-system-hwmon-dev
+Architecture: amd64 arm64
+Multi-Arch: same
+Section: libdevel
+Depends: librptadv-system-hwmon1 (= ${binary:Version}), ${misc:Depends}
+Description: Development files for the RPT Advanced hwmon adapter
+ Header and linker symlink for the versioned hwmon library.

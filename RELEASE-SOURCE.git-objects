@@ -1,0 +1,6 @@
+100644 blob 341ff307327c0241e6853105f9c4d7610596dbbd	rust/hwmon-adapter/Cargo.toml
+100644 blob 99d5cb6caaef8d6a5e59da23ac58bd128b1d41ba	rust/hwmon-adapter/build.rs
+100644 blob 4cc412b15085542ccc9aed9bdfc95dfebb7abec3	rust/hwmon-adapter/include/rptadv_hwmon_adapter.h
+100644 blob 7273ee36ce076846accaf68f37ea91d100e22d75	rust/hwmon-adapter/src/lib.rs
+100644 blob 1c6410ce975de71d8a7815ab8421f554cc263beb	rust/hwmon-adapter/src/tests.rs
+100644 blob 335c8e59e0494c346b63c1dbcc7054a47417a414	rust/hwmon-adapter/wrapper.h
