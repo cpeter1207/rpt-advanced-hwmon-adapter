@@ -1,0 +1,6 @@
+d8d9c5a4695d285a8464f281739e19e1bc85bb9e9cbd16d2d735b68f32228ad9  rust/hwmon-adapter/build.rs
+79ecc813a4afcd57628ba176605a8f205130b0aa696e3aa0f6e17dde57576e9a  rust/hwmon-adapter/Cargo.toml
+b3f1a756ccd25b982f13c2b0af1019546fde8e4c54597c4e4c45099f9a75462f  rust/hwmon-adapter/include/rptadv_hwmon_adapter.h
+bf7b36ba4a03e14308774f2488be69a8efe8ba106e229e6d11637c73e4ca9a5f  rust/hwmon-adapter/src/lib.rs
+c342099be2e24b832fd1510be4da9e41cac182f923ce04ba295d33f13d43f053  rust/hwmon-adapter/src/tests.rs
+3c904d758f43ae9be37f116c484ed9eec418dbd544f0199a16ce807ec6100c2d  rust/hwmon-adapter/wrapper.h
